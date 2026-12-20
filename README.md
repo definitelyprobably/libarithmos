@@ -1,12 +1,10 @@
 # libarithmos
 
-[![Build Status](https://travis-ci.com/definitelyprobably/libarithmos.svg?branch=master)](https://travis-ci.com/definitelyprobably/libarithmos)
-
 This library can compare strings to a defined number format (think C strtol or C++ stringstream). It can also convert numbers from one format to another, and extract information about the number. It's not fast, but it does the job. The typical usage would be parsing command-line inputs to your program to catch malformed strings.
 
 ## Building
 
-Clone the repo and configure, build and install as usual. See the INSTALL.md file for more details. A C++11 compiler is required and autotools will need to be installed if building from a clone of the repo, but there are no other external dependencies. If you want to just install the library, you can take a libarithmos tarball from the [releases page] and then autotools is not required, only a C++11 compiler is needed.
+Clone the repo and configure, build and install as usual. See the INSTALL.md file for more details. A C++11 compiler is required and autotools will need to be installed if building from a clone of the repo, but there are no other external dependencies. If you want to just install the library, you can take a libarithmos tarball from the [releases page] and then autotools is not required, only a C++11 compiler is needed. If you have cloned the library and see command-not-found errors, run `autoreconf -f -i` to update older files.
 
 ## Documentation
 
